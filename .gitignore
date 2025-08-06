@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+
+!/7.4/
+!/package.json
+
+node_modules/
+.DS_Store
+.idea/
+*.log
+package-lock.json
